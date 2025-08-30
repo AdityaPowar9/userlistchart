@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/userlistchart/static/css/main.7bb6b265.css",
+    "main.js": "/userlistchart/static/js/main.5ced6150.js",
+    "static/js/453.cbba2d30.chunk.js": "/userlistchart/static/js/453.cbba2d30.chunk.js",
+    "index.html": "/userlistchart/index.html",
+    "main.7bb6b265.css.map": "/userlistchart/static/css/main.7bb6b265.css.map",
+    "main.5ced6150.js.map": "/userlistchart/static/js/main.5ced6150.js.map",
+    "453.cbba2d30.chunk.js.map": "/userlistchart/static/js/453.cbba2d30.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7bb6b265.css",
+    "static/js/main.5ced6150.js"
+  ]
+}
